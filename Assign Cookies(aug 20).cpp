@@ -46,6 +46,9 @@ int main() {
     vector<int> s ={1,1};
     vector<int> g ={1,2,3};
     cout<< sm.findContentChildren(g,s);
+    
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
     
 
